@@ -15,4 +15,4 @@ diversi livelli della mapppa : dalla cartina politica a quela con i dati relativ
 Per testare che l' obiettivo primario dell' applicazione , ovvero quello di fornire dati corretti e precisi  fosse stato adempito , 
 ci è bastato visualizzare i dati visitando un sito di previsioni meteo
 
-Ringraziamenti a [buche](https://github.com/buche) per la sua [leaflet map repository](https://github.com/buche/leaflet-openweathermap) 
+Ringraziamenti a [buche](https://github.com/buche) per la sua [leaflet map repository](https://github.com/buche/leaflet-openweathermap) , a [FontAwesome](https://fontawesome.com/) per il CSS e [WeatherIcon](https://peter.build/weather-underground-icons/) per le icone del meteo.
